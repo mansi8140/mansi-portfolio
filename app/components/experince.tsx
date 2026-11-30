@@ -13,7 +13,7 @@ import Image from "next/image";
 const experiences = [
   {
     role: "Software Engineer",
-    company: "BE Networks | Richardson, TX",
+    company: "BE Networks, Richardson, TX",
     duration: "January 2024 – Present",
     details: [
       <>
