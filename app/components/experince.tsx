@@ -13,14 +13,56 @@ import Image from "next/image";
 const experiences = [
   {
     role: "Software Engineer",
-    company: "BE Networks, Richardson, TX",
-    duration: "January 2024 - Present",
+    company: "BE Networks | Richardson, TX",
+    duration: "January 2024 – Present",
     details: [
-      "Led delivery of SensAI, an AI assistant for network operations, coordinating frontend, backend, and QA work from planning through release.",
-      "Built a searchable network topology explorer for deployments with thousands of devices, with lazy loading, keyboard navigation, and shareable links to individual devices.",
-      "Built a FastAPI gateway with PydanticAI that supports multiple model providers and streams responses to the UI. Developed reusable MCP servers that connect AI assistants to network data and documentation.",
-      "Migrated legacy JavaScript interfaces to React and TypeScript with TanStack Router, TanStack Query, and Mantine, improving load times by about 25%.",
-      "Used DSPy to improve AI outputs with more than 200 examples and tracked regressions in MLflow.",
+      <>
+        <strong>AI Engineering &amp; Technical Leadership:</strong>{" "}
+        Lead a team of four engineers in developing SensAI, an AI-powered
+        network operations assistant, driving architecture decisions,
+        implementation, code reviews, feature planning, and cross-functional
+        delivery.
+      </>,
+      <>
+        <strong>MCP &amp; AI Infrastructure:</strong>{" "}
+        Designed reusable AI integrations using Model Context Protocol (MCP),
+        contributing to six MCP servers with approximately 40 tools for
+        network topology, configuration, monitoring, troubleshooting, and
+        documentation.
+      </>,
+      <>
+        <strong>Frontend Modernization:</strong>{" "}
+        Drove the migration of a large-scale legacy JavaScript application to
+        React and TypeScript using TanStack Query, TanStack Router, Mantine,
+        and Storybook, establishing reusable architecture and engineering
+        standards adopted by 10+ developers.
+      </>,
+      <>
+        <strong>Scalable UI Architecture:</strong>{" "}
+        Architected a reusable hierarchical navigation system for Spectrum-X
+        network infrastructure, supporting thousands of devices, eight
+        network topologies, and 33+ node types with lazy loading, deep
+        linking, and alarm visualization.
+      </>,
+      <>
+        <strong>Performance Engineering:</strong>{" "}
+        Optimized data-intensive applications through caching, virtualization,
+        efficient state management, and rendering optimization, reducing
+        unnecessary re-renders by approximately 40% and duplicate API
+        requests by 60–70%.
+      </>,
+      <>
+        <strong>Full-Stack Development:</strong>{" "}
+        Built and integrated services using React, NestJS, Python, FastAPI,
+        Redis, and Neo4j, supporting multi-provider LLM integrations,
+        real-time streaming, standardized APIs, and centralized logging.
+      </>,
+      <>
+        <strong>Quality &amp; Developer Experience:</strong>{" "}
+        Established reusable components, engineering guidelines, API
+        contracts, and technical documentation while contributing to 350+
+        automated tests across unit, integration, and end-to-end workflows.
+      </>,
     ],
     logo: "/be-networks.png",
   },
