@@ -29,40 +29,31 @@ const About = () => {
         >
           <motion.div>
             <p className="text-lg text-gray-400 mt-3 font-[Inter]">
-              I&apos;m <span className="font-bold text-white">Mansi Patel</span>
-              , a passionate and results-driven Software Developer dedicated to
-              building scalable and high-performance applications that drive
-              business success.
+              I started out building web and mobile interfaces, and over time my
+              work grew to include backend services and AI features. Today, I
+              build tools that help teams make sense of complex systems. My
+              strength is taking a workflow with a lot of moving parts and
+              figuring out what people need to see, what they need to do next,
+              and how to make both clear.
             </p>
-            <p className="text-lg text-gray-400 mt-3 font-[Inter] ">
-              With a Master&apos;s degree in Computer Science from the
+            <p className="text-lg text-gray-400 mt-3 font-[Inter]">
+              I&apos;m most excited about work where small design and engineering
+              decisions make someone&apos;s day easier. I&apos;m looking for a
+              hands-on software engineering role where I can work closely with
+              design and product, build features from idea to release, and
+              explore where AI can help people get things done.
+            </p>
+            <p className="text-lg text-gray-400 mt-3 font-[Inter]">
+              I earned my master&apos;s in computer science from the{" "}
               <a
                 href="https://www.uta.edu/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-bold text-red-400 px-1 underline"
+                className="font-bold text-red-400 underline"
               >
-                University of Texas at Arlington,
+                University of Texas at Arlington
               </a>
-              I have gained valuable experience in building robust web
-              applications, optimizing performance, and solving complex software
-              challenges.{" "}
-            </p>{" "}
-            <p className="text-lg text-gray-400 mt-3 font-[Inter]">
-              At <span className="font-bold text-white">BE Networks</span>,I
-              have worked on software development, AI-powered solutions, and
-              system performance optimization, contributing to projects that
-              drive business efficiency. Previously, at{" "}
-              <span className="font-bold text-white">Moltech</span>, I was
-              involved in developing web solutions that optimized business
-              operations, implementing automation workflows, and enhancing UI/UX
-              for enterprise applications.
-            </p>
-            <p className="text-lg text-gray-400 mt-3 font-[Inter]">
-              I am committed to continuous learning, exploring new technologies,
-              and improving existing systems to create meaningful and impactful
-              digital experiences. Writing{" "}
-              <em>clean, efficient, and optimized code</em> is my mantra!
+              .
             </p>
           </motion.div>
 
@@ -70,25 +61,28 @@ const About = () => {
             <h3 className="text-xl font-semibold mb-4">Tech Stack</h3>
             <div className="flex flex-wrap gap-3">
               {[
-                "HTML",
-                "JavaScript",
-                "TypeScript",
-                "Java",
+                "DSPy",
+                "FastAPI",
+                "MCP Servers",
                 "React",
+                "JavaScript",
+                "Semantic HTML",
+                "TypeScript",
                 "Next.js",
-                "Angular",
-                "Framer Motion",
-                "API",
-                "Spring Boot",
-                "NestJs",
+                "Python",
+                "PydanticAI",
+                "NestJS",
+                "REST APIs",
+                "TanStack Router",
+                "TanStack Query",
+                "Mantine",
                 "Tailwind CSS",
-                "SCSS",
-                "MYSQL",
-                "MongoDB",
+                "Jest",
+                "Cypress",
+                "Docker",
+                "Neo4j",
+                "Redis",
                 "Git",
-                "Tortoise",
-                "Data Structures",
-                "Algorithms",
               ].map((skill) => (
                 <span
                   key={skill}
