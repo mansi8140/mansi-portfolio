@@ -14,19 +14,55 @@ const experiences = [
   {
     role: "Software Engineer",
     company: "BE Networks, Richardson, TX",
-    duration: "January 2024 - Present",
+    duration: "January 2024 – Present",
     details: [
-      "Migrating a legacy JavaScript codebase to ReactJS, using Redux for state management, TanStack Router for routing, TanStack Query for data handling, and Mantine for UI component design — resulting in a more modular, performant, and maintainable frontend architecture.",
-      "Engineered a scalable front-end application using JavaScript and TypeScript, leveraging NestJS to build microservices and RESTful APIs.",
-      "Designed and developed a NestJS-based microservice middleware connecting the GUI layer to a Prompt Service, enabling seamless end-to-end (E2E) communication across AI-driven components.",
-      "Implemented NestJS interceptors for logging, response transformation, and error handling, improving observability and ensuring consistent API responses.",
-      "Integrated the LangChain framework to enhance chatbot functionality, optimizing conversational flows and documenting DTOs and service architecture in Confluence.",
-      "Refactored system architecture, improving UI performance with CSS optimizations and state management.",
-      "Developed custom exception filters in NestJS to standardize error handling and strengthen microservice reliability.",
-      "Wrote and maintained unit, integration, and E2E tests using Jest, reducing critical bugs by 25% and achieving 99% application uptime.",
-      "Utilized Postman for in-depth API testing and documentation, streamlining communication between front-end and back-end teams.",
-      "Leveraged GitHub and TortoiseHg for version control, managing branching strategies and collaborative pull requests to maintain clean, maintainable codebases.",
-      "Participated in code reviews, supported CI/CD pipelines, and delivered secure, high-performance deployments in an Agile Scrum environment.",
+      <>
+        <strong>AI Engineering &amp; Technical Leadership:</strong>{" "}
+        Lead a team of four engineers in developing SensAI, an AI-powered
+        network operations assistant, driving architecture decisions,
+        implementation, code reviews, feature planning, and cross-functional
+        delivery.
+      </>,
+      <>
+        <strong>MCP &amp; AI Infrastructure:</strong>{" "}
+        Designed reusable AI integrations using Model Context Protocol (MCP),
+        contributing to six MCP servers with approximately 40 tools for
+        network topology, configuration, monitoring, troubleshooting, and
+        documentation.
+      </>,
+      <>
+        <strong>Frontend Modernization:</strong>{" "}
+        Drove the migration of a large-scale legacy JavaScript application to
+        React and TypeScript using TanStack Query, TanStack Router, Mantine,
+        and Storybook, establishing reusable architecture and engineering
+        standards adopted by 10+ developers.
+      </>,
+      <>
+        <strong>Scalable UI Architecture:</strong>{" "}
+        Architected a reusable hierarchical navigation system for Spectrum-X
+        network infrastructure, supporting thousands of devices, eight
+        network topologies, and 33+ node types with lazy loading, deep
+        linking, and alarm visualization.
+      </>,
+      <>
+        <strong>Performance Engineering:</strong>{" "}
+        Optimized data-intensive applications through caching, virtualization,
+        efficient state management, and rendering optimization, reducing
+        unnecessary re-renders by approximately 40% and duplicate API
+        requests by 60–70%.
+      </>,
+      <>
+        <strong>Full-Stack Development:</strong>{" "}
+        Built and integrated services using React, NestJS, Python, FastAPI,
+        Redis, and Neo4j, supporting multi-provider LLM integrations,
+        real-time streaming, standardized APIs, and centralized logging.
+      </>,
+      <>
+        <strong>Quality &amp; Developer Experience:</strong>{" "}
+        Established reusable components, engineering guidelines, API
+        contracts, and technical documentation while contributing to 350+
+        automated tests across unit, integration, and end-to-end workflows.
+      </>,
     ],
     logo: "/be-networks.png",
   },
