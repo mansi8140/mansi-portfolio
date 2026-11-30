@@ -29,7 +29,9 @@ const Hero = () => {
           Hi, I&apos;m Mansi Patel
         </h1>
         <p className="text-lg text-gray-400 mt-3 font-[Inter]">
-        Building Engaging, Scalable, and High-Impact Web Applications That Redefine Digital Experiences.
+          I&apos;m a software engineer who builds web apps with React and
+          TypeScript and develops AI features. I&apos;m passionate about making
+          complex tools easier for people to use.
         </p>
         {/* Download Resume Button */}
         <a
