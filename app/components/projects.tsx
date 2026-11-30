@@ -5,6 +5,14 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+    title: "Cloud-Native AI Task Processing Platform",
+    subtitle: "Python, FastAPI, Amazon SQS, Bedrock, DynamoDB, S3, Docker | Sep '26 – Present",
+    description:
+      "Built an asynchronous platform that queues AI jobs in Amazon SQS and runs Bedrock inference in background workers. DynamoDB tracks job status and S3 stores results. The workers use retries, idempotent processing, and a dead-letter queue to handle failures and recover from crashes.",
+    link: "https://medium.com/@mansipatel3104/what-happens-when-an-sqs-worker-crashes-understanding-visibility-timeout-64391f04a3c2",
+    linkLabel: "Read about SQS worker recovery",
+  },
+  {
     title: "Life Insurance Management System",
     subtitle: "Angular, Spring Boot, MySQL | Jan '25",
     description:
@@ -69,6 +77,7 @@ const Projects = () => {
           >
             <button
               onClick={() => handleToggle(index)}
+              aria-expanded={openIndex === index}
               className="flex justify-between items-center w-full p-4 text-lg font-semibold  bg-gray-800 text-white cursor-pointer rounded-lg transition-all duration-300 hover:bg-gray-600"
             >
               {project.title}
@@ -84,7 +93,6 @@ const Projects = () => {
                   initial={false}
                   animate={{
                     opacity: openIndex === index ? 1 : 0,
-                    maxHeight: openIndex === index ? "300px" : "0px",
                     padding: openIndex === index ? "1rem" : "0rem",
                   }}
                   transition={{ duration: 0.5, ease: "easeOut" }}
@@ -100,7 +108,7 @@ const Projects = () => {
                     rel="noopener noreferrer"
                     className="mt-3 inline-flex items-center gap-2 text-orange-400 hover:text-orange-300 transition-all duration-300"
                   >
-                    View Project <HiArrowRight className="text-xl" />
+                    {project.linkLabel ?? "View Project"} <HiArrowRight className="text-xl" />
                   </a>
                 </motion.div>
               )}
