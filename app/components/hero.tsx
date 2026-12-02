@@ -30,8 +30,8 @@ const Hero = () => {
         </h1>
         <p className="text-lg text-gray-400 mt-3 font-[Inter]">
           I&apos;m a software engineer who builds web apps with React and
-          TypeScript and develops AI features. I&apos;m passionate about making
-          complex tools easier for people to use.
+          TypeScript. I enjoy making complex workflows easier to use and
+          building AI features that help people get things done.
         </p>
         {/* Download Resume Button */}
         <a
